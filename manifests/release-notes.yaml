@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: release-notes
+data:
+  release: "v1.0"
+  description: "Initial production-style storefront release"
