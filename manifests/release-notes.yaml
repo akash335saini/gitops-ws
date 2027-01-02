@@ -3,5 +3,5 @@ kind: ConfigMap
 metadata:
   name: release-notes
 data:
-  release: "v1.0"
+  release: "v1.0.1"
   description: "Initial production-style storefront release"
